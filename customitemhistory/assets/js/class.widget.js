@@ -11,6 +11,11 @@
  ** You should have received a copy of the GNU Affero General Public License along with this program.
  ** If not, see <https://www.gnu.org/licenses/>.
  **/
+/*
+ ** Modifications Copyright (C) 2025 Nicolo Frison
+ **
+ ** Modifications licensed under the same terms as above (AGPLv3).
+ **/
 
 class CWidgetCustomItemHistory extends CWidget {
   static VALUE_TYPE_IMAGE = "image";
