@@ -30,7 +30,7 @@ class Widget extends CWidget {
 	];
 
 	public function getDefaultName(): string {
-		return _('Item history');
+		return _('Custom item history');
 	}
 
 	public function getTranslationStrings(): array {
