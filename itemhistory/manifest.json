@@ -2,11 +2,11 @@
   "manifest_version": 2.0,
   "id": "customitemhistory",
   "type": "widget",
-  "name": "Item history",
+  "name": "Custom Item history",
   "namespace": "CustomItemHistory",
   "version": "1.0",
-  "author": "Zabbix",
-  "description": "Displays the latest data for the selected items with an option to add progress bar visualizations, customize report columns, and display images for binary data types.",
+  "author": "Nicolo Frison",
+  "description": "Displays the latest data for the selected items with an option to add progress bar visualizations, customize report columns, and display images for binary data types. Also enable/disable of the \"Name\" column",
   "url": "web_interface/frontend_sections/dashboards/widgets/item_history",
   "widget": {
     "size": {
