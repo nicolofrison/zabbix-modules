@@ -12,7 +12,7 @@
  ** If not, see <https://www.gnu.org/licenses/>.
  **/
 
-class CWidgetItemHistory extends CWidget {
+class CWidgetCustomItemHistory extends CWidget {
   static VALUE_TYPE_IMAGE = "image";
   static VALUE_TYPE_RAW = "raw";
 
@@ -39,7 +39,7 @@ class CWidgetItemHistory extends CWidget {
   #selected_key_ = null;
 
   onStart() {
-    if (this._fields.sortorder === CWidgetItemHistory.NEW_VALUES_BOTTOM) {
+    if (this._fields.sortorder === CWidgetCustomItemHistory.NEW_VALUES_BOTTOM) {
       this._events = {
         ...this._events,
         scrollHandler: () => {
@@ -61,7 +61,7 @@ class CWidgetItemHistory extends CWidget {
   }
 
   onActivate() {
-    if (this._fields.sortorder === CWidgetItemHistory.NEW_VALUES_BOTTOM) {
+    if (this._fields.sortorder === CWidgetCustomItemHistory.NEW_VALUES_BOTTOM) {
       this._contents.scrollTop = this._contents.scrollHeight + 1;
 
       this._contents.addEventListener("scroll", this._events.scrollHandler);
@@ -69,7 +69,7 @@ class CWidgetItemHistory extends CWidget {
   }
 
   onDeactivate() {
-    if (this._fields.sortorder === CWidgetItemHistory.NEW_VALUES_BOTTOM) {
+    if (this._fields.sortorder === CWidgetCustomItemHistory.NEW_VALUES_BOTTOM) {
       this._contents.removeEventListener("scroll", this._events.scrollHandler);
     }
   }
@@ -151,7 +151,7 @@ class CWidgetItemHistory extends CWidget {
       this.#markSelected();
     }
 
-    if (this._fields.sortorder === CWidgetItemHistory.NEW_VALUES_BOTTOM) {
+    if (this._fields.sortorder === CWidgetCustomItemHistory.NEW_VALUES_BOTTOM) {
       if (this.#scroll_bottom) {
         this._contents.scrollTop = this._contents.scrollHeight + 1;
       }
@@ -198,7 +198,7 @@ class CWidgetItemHistory extends CWidget {
   }
 
   onResize() {
-    if (this._fields.sortorder === CWidgetItemHistory.NEW_VALUES_BOTTOM) {
+    if (this._fields.sortorder === CWidgetCustomItemHistory.NEW_VALUES_BOTTOM) {
       if (this.#scroll_bottom) {
         this._contents.scrollTop = this._contents.scrollHeight + 1;
       }
@@ -315,7 +315,7 @@ class CWidgetItemHistory extends CWidget {
           this.#binary_data_cache.set(url, binary_data);
 
           switch (binary_data.type) {
-            case CWidgetItemHistory.VALUE_TYPE_IMAGE:
+            case CWidgetCustomItemHistory.VALUE_TYPE_IMAGE:
               if ("thumbnail" in binary_data) {
                 this.#makeThumbnailButton(buttons, binary_data);
               } else {
@@ -323,7 +323,7 @@ class CWidgetItemHistory extends CWidget {
               }
               break;
 
-            case CWidgetItemHistory.VALUE_TYPE_RAW:
+            case CWidgetCustomItemHistory.VALUE_TYPE_RAW:
               this.#makeBinaryButton(buttons, binary_data);
               break;
 
@@ -357,14 +357,14 @@ class CWidgetItemHistory extends CWidget {
       button.classList.add(ZBX_STYLE_BTN_LINK);
 
       switch (binary_data.type) {
-        case CWidgetItemHistory.VALUE_TYPE_IMAGE:
+        case CWidgetCustomItemHistory.VALUE_TYPE_IMAGE:
           const img = document.createElement("img");
           img.alt = button.dataset.alt;
 
           this.#addHintbox(button, img);
           break;
 
-        case CWidgetItemHistory.VALUE_TYPE_RAW:
+        case CWidgetCustomItemHistory.VALUE_TYPE_RAW:
           const curl = this.#getHintboxContentCUrl(button);
           curl.setArgument(
             "action",
