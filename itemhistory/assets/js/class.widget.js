@@ -255,7 +255,7 @@ class CWidgetItemHistory extends CWidget {
       const cell = button.closest("td");
       const curl = new Curl("zabbix.php");
 
-      curl.setArgument("action", "widget.itemhistory.value.check");
+      curl.setArgument("action", "modules.customitemhistory.value.check");
       curl.setArgument("itemid", cell.dataset.itemid);
 
       if (button.classList.contains("btn-thumbnail")) {
@@ -366,7 +366,10 @@ class CWidgetItemHistory extends CWidget {
 
         case CWidgetItemHistory.VALUE_TYPE_RAW:
           const curl = this.#getHintboxContentCUrl(button);
-          curl.setArgument("action", "widget.itemhistory.binary_value.get");
+          curl.setArgument(
+            "action",
+            "modules.customitemhistory.binary_value.get"
+          );
 
           this.#addHintbox(button, "", curl);
           break;
@@ -421,7 +424,7 @@ class CWidgetItemHistory extends CWidget {
 
         const curl = this.#getHintboxContentCUrl(button);
 
-        curl.setArgument("action", "widget.itemhistory.image_value.get");
+        curl.setArgument("action", "modules.customitemhistory.image_value.get");
         content.src = curl.getUrl();
         container.innerHTML = "";
         container.append(content);

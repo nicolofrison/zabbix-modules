@@ -1,6 +1,6 @@
 {
   "manifest_version": 2.0,
-  "id": "itemhistory",
+  "id": "customitemhistory",
   "type": "widget",
   "name": "Item history",
   "namespace": "CustomItemHistory",
@@ -29,23 +29,23 @@
     ]
   },
   "actions": {
-    "widget.itemhistory.view": {
+    "modules.customitemhistory.view": {
       "class": "WidgetView"
     },
-    "widget.itemhistory.column.edit": {
+    "modules.customitemhistory.column.edit": {
       "class": "ColumnEdit",
       "view": "column.edit",
       "layout": "layout.json"
     },
-    "widget.itemhistory.value.check": {
+    "modules.customitemhistory.value.check": {
       "class": "ValueCheck",
       "layout": "layout.json"
     },
-    "widget.itemhistory.binary_value.get": {
+    "modules.customitemhistory.binary_value.get": {
       "class": "BinaryValueGet",
       "layout": "layout.json"
     },
-    "widget.itemhistory.image_value.get": {
+    "modules.customitemhistory.image_value.get": {
       "class": "ImageValueGet",
       "layout": "layout.image"
     }

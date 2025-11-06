@@ -73,7 +73,7 @@ window.widget_form = new class extends CWidgetForm {
 				this.#column_index = this.#list_columns.querySelectorAll('tr').length;
 
 				column_popup = PopUp(
-					'widget.itemhistory.column.edit',
+					'modules.customitemhistory.column.edit',
 					{templateid: this.#templateid},
 					{
 						dialogueid: 'item-history-column-edit-overlay',
@@ -90,7 +90,7 @@ window.widget_form = new class extends CWidgetForm {
 				this.#column_index = target.closest('tr').querySelector('[name="sort_order[columns][]"]').value;
 
 				column_popup = PopUp(
-					'widget.itemhistory.column.edit',
+					'modules.customitemhistory.column.edit',
 					{
 						...form_fields.columns[this.#column_index],
 						edit: 1,
