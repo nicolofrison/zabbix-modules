@@ -14,7 +14,7 @@
 **/
 
 
-namespace Widgets\ItemHistory;
+namespace Modules\CustomItemHistory;
 
 use Zabbix\Core\CWidget;
 

@@ -21,9 +21,9 @@
  * @var array $data
  */
 
-use Widgets\ItemHistory\Widget;
+use Modules\CustomItemHistory\Widget;
 
-use Widgets\ItemHistory\Includes\{
+use Modules\CustomItemHistory\Includes\{
 	WidgetForm,
 	CWidgetFieldColumnsList
 };

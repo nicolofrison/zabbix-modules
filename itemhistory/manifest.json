@@ -3,7 +3,7 @@
   "id": "itemhistory",
   "type": "widget",
   "name": "Item history",
-  "namespace": "ItemHistory",
+  "namespace": "CustomItemHistory",
   "version": "1.0",
   "author": "Zabbix",
   "description": "Displays the latest data for the selected items with an option to add progress bar visualizations, customize report columns, and display images for binary data types.",

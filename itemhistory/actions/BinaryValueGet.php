@@ -14,7 +14,7 @@
 **/
 
 
-namespace Widgets\ItemHistory\Actions;
+namespace Modules\CustomItemHistory\Actions;
 
 use API,
 	CController,

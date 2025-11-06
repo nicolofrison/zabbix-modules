@@ -14,7 +14,7 @@
 **/
 
 
-use Widgets\ItemHistory\Includes\CWidgetFieldColumnsList;
+use Modules\CustomItemHistory\Includes\CWidgetFieldColumnsList;
 
 ?>
 

@@ -14,7 +14,7 @@
 **/
 
 
-namespace Widgets\ItemHistory\Includes;
+namespace Modules\CustomItemHistory\Includes;
 
 use CWidgetsData;
 

@@ -14,7 +14,7 @@
 **/
 
 
-namespace Widgets\ItemHistory\Actions;
+namespace Modules\CustomItemHistory\Actions;
 
 use API,
 	CArrayHelper,
@@ -23,7 +23,7 @@ use API,
 	CItemHelper,
 	CNumberParser;
 
-use	Widgets\ItemHistory\Includes\CWidgetFieldColumnsList;
+use	Modules\CustomItemHistory\Includes\CWidgetFieldColumnsList;
 
 class WidgetView extends CControllerDashboardWidgetView {
 

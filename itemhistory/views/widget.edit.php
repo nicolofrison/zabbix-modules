@@ -21,7 +21,7 @@
  * @var array $data
  */
 
-use Widgets\ItemHistory\Includes\CWidgetFieldColumnsListView;
+use Modules\CustomItemHistory\Includes\CWidgetFieldColumnsListView;
 
 (new CWidgetFormView($data))
 	->addField(

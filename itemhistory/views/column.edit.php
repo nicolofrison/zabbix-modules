@@ -19,7 +19,7 @@
  * @var array $data
  */
 
-use Widgets\ItemHistory\Includes\CWidgetFieldColumnsList;
+use Modules\CustomItemHistory\Includes\CWidgetFieldColumnsList;
 
 $form = (new CForm())
 	->setId('item_history_column_edit_form')

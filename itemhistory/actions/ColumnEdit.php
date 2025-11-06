@@ -14,7 +14,7 @@
 **/
 
 
-namespace Widgets\ItemHistory\Actions;
+namespace Modules\CustomItemHistory\Actions;
 
 use API,
 	CController,
@@ -22,8 +22,8 @@ use API,
 	CNumberParser,
 	CParser;
 
-use Widgets\ItemHistory\Includes\CWidgetFieldColumnsList;
-use Widgets\ItemHistory\Widget;
+use Modules\CustomItemHistory\Includes\CWidgetFieldColumnsList;
+use Modules\CustomItemHistory\Widget;
 
 class ColumnEdit extends CController {
 
