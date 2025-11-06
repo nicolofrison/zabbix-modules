@@ -104,6 +104,10 @@ class WidgetForm extends CWidgetForm {
 				new CWidgetFieldCheckBox('show_timestamp', _('Show timestamp'))
 			)
 			->addField(
+				(new CWidgetFieldCheckBox('show_name', _('Show name')))
+					->setDefault(true)
+			)
+			->addField(
 				(new CWidgetFieldRadioButtonList('show_column_header', _('Show column header'), [
 					self::COLUMN_HEADER_OFF => _('Off'),
 					self::COLUMN_HEADER_HORIZONTAL => _('Horizontal'),

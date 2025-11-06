@@ -50,24 +50,28 @@ else {
 		}
 
 		if ($is_layout_vertical) {
-			foreach ($data['columns'] as $column) {
-				$tag = $data['show_column_header'] == WidgetForm::COLUMN_HEADER_VERTICAL
-					? new CVertical($column['name'])
-					: new CSpan($column['name']);
+			if ($data['show_name']) {
+				foreach ($data['columns'] as $column) {
+					$tag = $data['show_column_header'] == WidgetForm::COLUMN_HEADER_VERTICAL
+						? new CVertical($column['name'])
+						: new CSpan($column['name']);
 
-				$table_header[] = (new CColHeader(
-					$tag->setTitle($column['name'])
-				))->setColSpan(2);
+					$table_header[] = (new CColHeader(
+						$tag->setTitle($column['name'])
+					))->setColSpan(2);
+				}
 			}
 		}
 		else {
-			$table_header[] = (new CColHeader(
-				$data['show_column_header'] == WidgetForm::COLUMN_HEADER_VERTICAL
-					? new CVertical(_x('Name', 'compact table header'))
-					: new CSpan(_x('Name', 'compact table header'))
-			))
-				->addClass(ZBX_STYLE_NOWRAP)
-				->addClass(ZBX_STYLE_CELL_WIDTH);
+			if ($data['show_name']) {
+				$table_header[] = (new CColHeader(
+					$data['show_column_header'] == WidgetForm::COLUMN_HEADER_VERTICAL
+						? new CVertical(_x('Name', 'compact table header'))
+						: new CSpan(_x('Name', 'compact table header'))
+				))
+					->addClass(ZBX_STYLE_NOWRAP)
+					->addClass(ZBX_STYLE_CELL_WIDTH);
+			}
 
 			$table_header[] = (new CColHeader(
 				$data['show_column_header'] == WidgetForm::COLUMN_HEADER_VERTICAL
@@ -149,7 +153,9 @@ else {
 						$data['show_timestamp']
 							? (new CCol(zbx_date2str(DATE_TIME_FORMAT_SECONDS, $clock)))->addClass(ZBX_STYLE_NOWRAP)
 							: null,
-						(new CCol($data['columns'][$item_value['column_index']]['name']))->addClass(ZBX_STYLE_NOWRAP),
+						$data['show_name']
+							? (new CCol($data['columns'][$item_value['column_index']]['name']))->addClass(ZBX_STYLE_NOWRAP)
+							: null,
 						...makeValueCell($data['columns'][$item_value['column_index']], $item_value)
 					]))
 						->addClass('has-broadcast-data')

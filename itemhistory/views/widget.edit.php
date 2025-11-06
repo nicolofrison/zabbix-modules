@@ -46,6 +46,9 @@ use Widgets\ItemHistory\Includes\CWidgetFieldColumnsListView;
 				new CWidgetFieldCheckBoxView($data['fields']['show_timestamp'])
 			)
 			->addField(
+				new CWidgetFieldCheckBoxView($data['fields']['show_name'])
+			)
+			->addField(
 				new CWidgetFieldRadioButtonListView($data['fields']['show_column_header'])
 			)
 			->addField(

@@ -48,6 +48,7 @@ class WidgetView extends CControllerDashboardWidgetView {
 			'show_column_header' => $this->fields_values['show_column_header'],
 			'show_thumbnail' => false,
 			'show_timestamp' => $this->fields_values['show_timestamp'],
+			'show_name' => $this->fields_values['show_name'],
 			'sortorder' => $this->fields_values['sortorder'],
 			'error' => null,
 			'user' => [
@@ -230,6 +231,7 @@ class WidgetView extends CControllerDashboardWidgetView {
 			'show_column_header' => $this->fields_values['show_column_header'],
 			'show_thumbnail' => $show_thumbnail,
 			'show_timestamp' => (bool) $this->fields_values['show_timestamp'],
+			'show_name' => (bool) $this->fields_values['show_name'],
 			'sortorder' => $this->fields_values['sortorder'],
 			'error' => null,
 			'user' => [
