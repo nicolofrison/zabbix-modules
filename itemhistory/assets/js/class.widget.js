@@ -410,17 +410,19 @@ class CWidgetItemHistory extends CWidget {
     button.dataset.hintbox = "1";
     button.dataset.hintboxStatic = "1";
     button.dataset.hintboxClass =
-      "dashboard-widget-itemhistory-hintbox" +
+      "dashboard-modules-customitemhistory-hintbox" +
       (content === "" ? " nowrap" : "");
 
     if (content instanceof HTMLImageElement) {
       button.addEventListener("onShowHint.hintBox", (e) => {
         const hint_box = e.target.hintBoxItem[0];
         const container = hint_box.querySelector(
-          ".dashboard-widget-itemhistory-hintbox"
+          ".dashboard-modules-customitemhistory-hintbox"
         );
 
-        hint_box.classList.add("dashboard-widget-itemhistory-hintbox-image");
+        hint_box.classList.add(
+          "dashboard-modules-customitemhistory-hintbox-image"
+        );
 
         const curl = this.#getHintboxContentCUrl(button);
 
@@ -433,7 +435,7 @@ class CWidgetItemHistory extends CWidget {
           entries.forEach((entry) => {
             if (entry.contentBoxSize) {
               const overlay = content.closest(
-                ".dashboard-widget-itemhistory-hintbox-image"
+                ".dashboard-modules-customitemhistory-hintbox-image"
               );
               const size = entry.contentBoxSize[0];
 
